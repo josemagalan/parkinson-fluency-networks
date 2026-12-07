@@ -133,7 +133,7 @@ Code: [MIT](LICENSE). `vendor/core_periphery_sbm` keeps its Apache-2.0 licence. 
 
 ### Article
 
-Herrera, E., Suárez-Coalla, P., Ahedo, V., & Galán, J. M. (2026). Network-based analysis of semantic, phonological, and action fluency in Parkinson’s disease on/off medication. *International Journal of Language & Communication Disorders, 62*(1), e70375. [https://doi.org/10.1111/1460-6984.70375](https://doi.org/10.1111/1460-6984.70375)
+Herrera, E., Suárez-Coalla, P., Ahedo, V., & Galán, J. M. (2027). Network-based analysis of semantic, phonological, and action fluency in Parkinson’s disease on/off medication. *International Journal of Language & Communication Disorders, 62*(1), e70375. [https://doi.org/10.1111/1460-6984.70375](https://doi.org/10.1111/1460-6984.70375)
 
 First published online on 7 December 2026. Volume 62, issue 1 is dated January 2027.
 
