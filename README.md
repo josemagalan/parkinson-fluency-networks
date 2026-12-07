@@ -5,8 +5,6 @@
 
 This repository contains the analysis code for the [published study](https://doi.org/10.1111/1460-6984.70375) of semantic, phonological and action fluency in Parkinson’s disease on and off medication.
 
-**Repository maintainer** · [José Manuel Galán](https://orcid.org/0000-0003-3360-7602), Universidad de Burgos.
-
 ## Analyses
 
 1. **Data.** It builds a token-level table from the raw verbal fluency responses (semantic, phonological and action fluency), with psycholinguistic annotation and each patient's on/off assessment order.
