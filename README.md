@@ -1,8 +1,13 @@
 # Verbal fluency networks in Parkinson's disease on and off medication
 
-Analysis code for the article *Network-based analysis of semantic, phonological, and action fluency in Parkinson's disease on/off medication
+[![Article DOI 10.1111/1460-6984.70375](https://img.shields.io/badge/Article%20DOI-10.1111%2F1460--6984.70375-blue)](https://doi.org/10.1111/1460-6984.70375)
+[![Code licence MIT](https://img.shields.io/badge/Code%20licence-MIT-green)](LICENSE)
 
-What the code does:
+This repository contains the analysis code for the [published study](https://doi.org/10.1111/1460-6984.70375) of semantic, phonological and action fluency in Parkinson’s disease on and off medication.
+
+**Repository maintainer** · [José Manuel Galán](https://orcid.org/0000-0003-3360-7602), Universidad de Burgos.
+
+## Analyses
 
 1. **Data.** It builds a token-level table from the raw verbal fluency responses (semantic, phonological and action fluency), with psycholinguistic annotation and each patient's on/off assessment order.
 2. **Participant-level analyses.** It compares word production and psycholinguistic means with the participant as the unit of analysis, adjusting the paired on/off comparisons for assessment session.
@@ -10,8 +15,6 @@ What the code does:
 4. **Core–periphery structure.** It fits Bayesian core–periphery stochastic block models (SBM; Gallagher et al., 2021) and estimates the lexical comparisons of Table 2 with linear mixed models, plus robustness and sensitivity checks.
 5. **Classification.** It evaluates logistic regression (L2-penalised), random forest, XGBoost, rotation forest, a super learner and TabPFN v2 with leave-one-participant-out cross-validation.
 6. **Figures.** It draws the co-occurrence and sequence networks coloured by core–periphery partition (Figures 1–3) and the psycholinguistic profiles by response position (Figure 4).
-
-The raw data are read from the authors' original processing pipeline. Some scripts also reproduce and audit that pipeline. The data are **not** included .
 
 ## Repository layout
 
@@ -130,10 +133,12 @@ Code: [MIT](LICENSE). `vendor/core_periphery_sbm` keeps its Apache-2.0 licence. 
 
 ## Citation
 
-Herrera, E., Suárez Coalla, M. P., Ahedo, V. & Galán, J. M. ([year]). Network-based analysis of semantic, phonological, and action fluency in Parkinson's disease on/off medication.
+### Article
+
+Herrera, E., Suárez-Coalla, P., Ahedo, V., & Galán, J. M. (2026). Network-based analysis of semantic, phonological, and action fluency in Parkinson’s disease on/off medication. *International Journal of Language & Communication Disorders, 62*(1), e70375. [https://doi.org/10.1111/1460-6984.70375](https://doi.org/10.1111/1460-6984.70375)
+
+First published online on 7 December 2026. Volume 62, issue 1 is dated January 2027.
+
+### Core–periphery model
 
 Gallagher, R. J., Young, J.-G., & Welles, B. F. (2021). A clarified typology of core–periphery structure in networks. *Science Advances*, 7(12), eabc9800. https://doi.org/10.1126/sciadv.abc9800
-
-## Authors
-
-Elena Herrera (Universidad de Oviedo, corresponding author), María Paz Suárez Coalla (Universidad de Oviedo), Virginia Ahedo (Universidad de Burgos) and José Manuel Galán (Universidad de Burgos).
