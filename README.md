@@ -2,6 +2,7 @@
 
 [![Article DOI 10.1111/1460-6984.70375](https://img.shields.io/badge/Article%20DOI-10.1111%2F1460--6984.70375-blue)](https://doi.org/10.1111/1460-6984.70375)
 [![Code licence MIT](https://img.shields.io/badge/Code%20licence-MIT-green)](LICENSE)
+[![Analysis languages R and Python](https://img.shields.io/badge/Analysis-R%20%2B%20Python-276DC3)](#requirements)
 
 This repository contains the analysis code for the [published study](https://doi.org/10.1111/1460-6984.70375) of semantic, phonological and action fluency in Parkinson’s disease on and off medication.
 
