@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="20" role="img" aria-labelledby="badge-title">
+  <title id="badge-title">Analysis: R + Python</title>
+  <clipPath id="badge-shape">
+    <rect width="116" height="20" rx="3"/>
+  </clipPath>
+  <g clip-path="url(#badge-shape)">
+    <rect width="116" height="20" fill="#555"/>
+    <rect x="53" width="63" height="20" fill="#276dc3"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="11">
+    <text x="26.5" y="14">Analysis</text>
+    <text x="84.5" y="14">R + Python</text>
+  </g>
+</svg>
